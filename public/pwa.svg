@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Dewan Perdagangan Islam Malaysia">
+  <rect width="512" height="512" fill="#fff"/>
+  <circle cx="144" cy="222" r="13" fill="#e51d34"/>
+  <circle cx="254" cy="136" r="13" fill="#e51d34"/>
+  <g fill="#075f54" transform="skewX(-9)">
+    <rect x="182" y="108" width="21" height="141" rx="10.5"/>
+    <rect x="216" y="110" width="21" height="139" rx="10.5"/>
+    <rect x="248" y="164" width="21" height="85" rx="10.5"/>
+    <rect x="280" y="166" width="21" height="83" rx="10.5"/>
+    <rect x="312" y="168" width="21" height="81" rx="10.5"/>
+  </g>
+  <text x="256" y="300" fill="#075f54" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" text-anchor="middle">DEWAN PERDAGANGAN</text>
+  <text x="256" y="344" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="800" text-anchor="middle">
+    <tspan fill="#e51d34">ISLAM</tspan><tspan fill="#075f54"> MALAYSIA</tspan>
+  </text>
+</svg>
